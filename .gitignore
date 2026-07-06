@@ -1,0 +1,32 @@
+# Media / data / models — never commit (large, regenerable)
+*.mp4
+*.avi
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.ply
+*.npz
+# Model weights / engines
+*.pt
+*.ckpt
+*.onnx
+*.engine
+# Generated data dirs
+output/
+frames*/
+frames_undistorted*/
+checkpoints/
+# Python / logs / OS
+__pycache__/
+*.pyc
+*.log
+*:Zone.Identifier
+.venv/
+.DS_Store
+
+# Keep curated portfolio figures/animations (person-free) despite the rules above
+!assets/
+!assets/*.png
+!assets/*.gif
+!assets/*.mp4
