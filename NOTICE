@@ -1,0 +1,24 @@
+NOTICE
+======
+
+This project is a personal research / portfolio project that builds on top of
+Meta's SAM 3D Body (Fast-SAM-3D-Body):
+
+    https://github.com/facebookresearch/sam-3d-body
+
+Some files in this repository are modified versions of files from that project
+(e.g. `demo_human.py`, `convert_backbone_tensorrt.py`, `convert_moge_encoder_trt.py`,
+`convert_yolo_pose_trt.py`, `build_tensorrt.sh`). Those files, and any use of the
+SAM 3D Body model/weights, remain subject to the SAM 3D Body license and terms —
+please refer to the upstream repository for the applicable license.
+
+The remaining code (multi-camera reconstruction, model-comparison framework in
+`pose_compare/`, and the exercise-recognition pipeline in `exercise_recog/`) was
+written by the repository author for demonstration purposes.
+
+Third-party models referenced (used via their own licenses, not redistributed here):
+- YOLO11 / RTMPose (Ultralytics / MMPose ecosystems)
+- NVIDIA TAO BodyPose3DNet
+- Ollama + Qwen2.5 (local LLM)
+
+No dataset, imagery, model weights, or video are included in this repository.

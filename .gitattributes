@@ -1,0 +1,11 @@
+# Normalize line endings to LF (repo authored on Linux/WSL).
+* text=auto eol=lf
+*.py  text eol=lf
+*.sh  text eol=lf
+*.md  text eol=lf
+*.json text eol=lf
+
+# Treat media as binary (in case any is ever added)
+*.png binary
+*.gif binary
+*.mp4 binary
