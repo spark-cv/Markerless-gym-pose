@@ -190,6 +190,7 @@ Unsupervised temporal segmentation + few-shot classification + optional local-LL
 
 ```bash
 conda activate fast_sam_3d_body          # torch 2.5.1+cu124, torchvision 0.20.1+cu124
+pip install -r requirements.txt          # project-specific deps (rtmlib, onnxruntime-gpu, ...)
 # TensorRT engines (optional, faster SAM/YOLO)
 bash build_tensorrt.sh
 

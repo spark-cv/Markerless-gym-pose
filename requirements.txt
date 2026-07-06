@@ -1,0 +1,21 @@
+# Dependencies for this project's own code (multi-view fusion, benchmarking,
+# exercise recognition). Runs on top of Meta's Fast-SAM-3D-Body environment.
+#
+#   torch==2.5.1+cu124, torchvision==0.20.1+cu124, and the sam_3d_body package
+#   come from the base Fast-SAM-3D-Body install (see that repo).
+#   Ollama (local LLM) is installed separately as a system service:
+#       curl -fsSL https://ollama.com/install.sh | sh  &&  ollama pull qwen2.5:7b
+
+# Core
+numpy
+opencv-python
+matplotlib
+Pillow
+
+# Pose models used in the pipeline / benchmarks
+ultralytics            # YOLO11-pose (person detection)
+rtmlib                 # RTMPose (real-time 2D pose)
+onnxruntime-gpu        # BodyPose3DNet / RTMPose ONNX inference
+
+# TensorRT conversion (optional; requires matching CUDA/TensorRT install)
+# tensorrt
