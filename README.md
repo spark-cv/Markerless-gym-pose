@@ -1,5 +1,11 @@
 # Markerless 3D Pose Estimation for Sensorless Fitness Equipment
 
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.5-red)
+![TensorRT](https://img.shields.io/badge/TensorRT-11-green)
+![ONNX Runtime](https://img.shields.io/badge/ONNX-Runtime-orange)
+![Local LLM](https://img.shields.io/badge/LLM-Ollama%20Qwen2.5-purple)
+
 Replacing laser-sensor hardware on gym machines with **multi-camera 3D human pose
 estimation**, so that machines *without* embedded sensors can be supported.
 This repo contains a full research/PoC pipeline: multi-view capture → 3D skeleton
