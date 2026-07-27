@@ -34,6 +34,33 @@ sensor. Goal: reproduce the same functionality (occupancy / rep / range-of-motio
 signals) on **sensorless machines** using cameras. The gym environment (occlusion by
 equipment, seated postures, 5–8 m camera distance) drives every design decision below.
 
+### Background — where this came from
+
+This project is a direct follow-on from an earlier
+**[biomechanics research internship](https://github.com/spark-cv/lifestep-internship)**,
+where I worked with the *instrumented* version of the same problem: Qualisys optical motion
+capture and force plates.
+
+That setup produces excellent data, but only under conditions the equipment dictates —
+reflective markers taped to the subject, a calibrated lab volume, and a force plate the
+subject has to step on. Part of my work there was surveying measurement systems, and
+**markerless analysis kept appearing as the direction the field was moving** precisely
+because it removes those constraints.
+
+A gym is the environment where those constraints bite hardest: you cannot mark up every
+member, and you cannot put a force plate under every machine. So when 3D human-pose models
+became strong enough to be worth testing, the obvious question was whether *calibrated
+cameras alone* could recover enough of the same signal to replace the sensor hardware.
+That question is this repository.
+
+Three things carried over concretely:
+
+| From the internship | Reused here |
+|---|---|
+| Multi-camera calibration, world-coordinate fusion, marker-skeleton reconstruction | The same geometry, but with pose-model keypoints instead of physical markers |
+| Gait-cycle detection from noisy joint-angle signals — where spectral/phase methods beat hand-tuned thresholds | Exercise-repetition segmentation, which is the same problem with a different periodic movement |
+| A 3D-rendering pitfall: Matplotlib scales each axis independently, silently distorting skeleton figures | Hit the identical bug again, and fixed it the same way (`set_box_aspect([1,1,1])`) |
+
 ---
 
 ## 2. System Overview
