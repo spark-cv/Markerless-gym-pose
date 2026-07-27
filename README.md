@@ -59,7 +59,7 @@ Three things carried over concretely:
 |---|---|
 | Multi-camera calibration, world-coordinate fusion, marker-skeleton reconstruction | The same geometry, but with pose-model keypoints instead of physical markers |
 | Gait-cycle detection from noisy joint-angle signals — where spectral/phase methods beat hand-tuned thresholds | Exercise-repetition segmentation, which is the same problem with a different periodic movement |
-| A 3D-rendering pitfall: Matplotlib scales each axis independently, silently distorting skeleton figures | Hit the identical bug again, and fixed it the same way (`set_box_aspect([1,1,1])`) |
+| 3D skeleton visualization | A Matplotlib pitfall — each axis scaled independently, silently distorting the figures — surfaced **here** first; the fix (`set_box_aspect([1,1,1])`) was then back-ported to re-make the internship visualizations |
 
 ---
 
